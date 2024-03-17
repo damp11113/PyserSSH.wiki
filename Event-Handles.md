@@ -4,8 +4,9 @@ To handle the event can use `on_user()` decorator
 ssh = Server()
 
 @ssh.on_user("...")
-def ...(channel, data, client):
+def ...(...output...):
   ...
+  return ..return..
 
 ```
 
