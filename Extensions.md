@@ -4,7 +4,9 @@ currently available only `progressbar`
 you can new issues for request new extensions
 
 # progressbar
-This extensions for show your progree
+This extensions for show your progress
+
+modify from [damp11113-library](https://github.com/damp11113/damp11113-library)
 
 ## indeterminateStatus
 ```py
