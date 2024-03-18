@@ -20,12 +20,17 @@ Called when user connected to server and authenticated
 
 **output** channel, client
 
-**return** True/False
+## connectsftp
+Called when user connected to server and authenticated with sftp
+
+**output** channel, client
 
 ## auth
 Called when user press enter to server and authenticating
 
 **output** channel, data, client
+
+**return** True/False
 ### data
 ```py
 {
