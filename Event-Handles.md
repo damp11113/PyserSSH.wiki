@@ -28,7 +28,7 @@ Called when user connected to server and authenticated with sftp
 ## auth
 Called when user press enter to server and authenticating
 
-**output** channel, data, client
+**output** data
 
 **return** True/False
 ### data
