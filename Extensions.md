@@ -1,6 +1,4 @@
 # Extensions
-currently available only `progressbar`
-
 you can new issues for request new extensions
 
 # progressbar
